@@ -1,0 +1,7 @@
+C:\Users\karde\OneDrive\Desktop\proje1\proje1\bin\Debug\proje1.exe.config
+C:\Users\karde\OneDrive\Desktop\proje1\proje1\bin\Debug\proje1.exe
+C:\Users\karde\OneDrive\Desktop\proje1\proje1\bin\Debug\proje1.pdb
+C:\Users\karde\OneDrive\Desktop\proje1\proje1\obj\Debug\proje1.csproj.AssemblyReference.cache
+C:\Users\karde\OneDrive\Desktop\proje1\proje1\obj\Debug\proje1.csproj.CoreCompileInputs.cache
+C:\Users\karde\OneDrive\Desktop\proje1\proje1\obj\Debug\proje1.exe
+C:\Users\karde\OneDrive\Desktop\proje1\proje1\obj\Debug\proje1.pdb
